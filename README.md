@@ -4,11 +4,11 @@
 
 Thoughts (only thoughts because lazy issue):
 * PebbleOS porting to another smartwatches
-* INDE (Integrated Neural Development Environment). Minimal **MOSTLY LOCAL** setup of agents and LLMs for software development
 * TODO
 
 Pet Projects/Prototypes:
 * git-cdi - find commits dependencies for merge without conflicts
+* [INDE](https://github.com/EvgenBuiko/inde) (Integrated Neural Development Environment) - Minimal **MOSTLY LOCAL** setup of agents and LLMs for software development
 * TODO
 
 <!--
