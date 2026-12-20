@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-**Stupid people idolize neural-like networks as smth called "AI". They launching it on all possible devices like what they made in past with DOOM. But the more stupid people who refuse this technique and wait when bubble blows up. And what? Bubble somehow blow away the technique???**
+**Stupid people idolize neural-like networks as smth called "AI". They embedded it into all actions even where is not needed. But the more stupid people who refuse this technique and wait when bubble blows up. And what? Bubble somehow blow away the technique?**
 
 Thoughts (only thoughts because lazy issue):
 * PebbleOS porting to another smartwatches
